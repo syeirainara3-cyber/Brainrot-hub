@@ -1,0 +1,71 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+    Name = "🧠 BRAINROT HUB 🧠",
+    Icon = "brain",           
+    LoadingTitle = "BRAINROT HUB LOADING...",
+    LoadingSubtitle = "Coded by: Syei Verse 🔥",
+    ShowText = "Rayfield",
+    Theme = "Bloom",
+    ToggleUIKeybind = "K",
+
+    ConfigurationSaving = {
+        Enabled = true,
+        FolderName = "BrainrotHub",
+        FileName = "Brainrot_Config"
+    },
+
+    KeySystem = true,
+    KeySettings = {
+        Title = "🧠 BRAINROT KEY SYSTEM 🧠",
+        Subtitle = "skibidi key needed fr",
+        Note = "Masukin key bro, jangan sigma pass",
+        FileName = "BrainrotKey",
+        SaveKey = true,
+        GrabKeyFromSite = false,
+        Key = {"brainrot", "skibidi", "rizzler", "gyatt"}   -- bisa kamu ganti nanti
+    }
+})
+
+-- Universal Tab
+local UniversalTab = Window:CreateTab("🌍 Universal", "chart-gantt")
+UniversalTab:CreateSection("📌 SCRIPT PALING BRAINROT DI ROBLOX")
+
+UniversalTab:CreateButton({
+    Name = "🔫 Aimbot Universal (OP)",
+    Callback = function()
+        loadstring(game:HttpGet('https://pastefy.app/dBA29Fhy/raw'))()
+    end,
+})
+
+UniversalTab:CreateButton({
+    Name = "👥 Copy Avatar (Rizz Version)",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Rael-Hub-27610"))()
+    end,
+})
+
+-- Brokhaven Tab
+local GameTab = Window:CreateTab("🏠 Brokhaven", "rewind")
+GameTab:CreateSection("🧠 BROKHAVEN BRAINROT SCRIPT")
+
+GameTab:CreateButton({
+    Name = "💀 Brokhaven Script (Sigma Edition)",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Daivd977/Coquettekk/refs/heads/main/README.md"))()
+    end,
+})
+
+-- Tambahan Brainrot Touch
+Rayfield:Notify({
+    Title = "🧠 BRAINROT HUB",
+    Content = "Hub berhasil dimuat bro! Jangan lupa rizz up game mu 🔥\nSemua script siap bikin kamu goated!",
+    Duration = 8,
+    Image = "check",
+})
+
+Rayfield:LoadConfiguration()
+
+-- Extra Brainrot Message di Console
+print("🧠 BRAINROT HUB LOADED SUCCESSFULLY 🧠")
+print("Made with skibidi rizz by Syei Verse")
